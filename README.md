@@ -7,7 +7,7 @@ I am a **Data Visualization Engineer** and **Analytics Consultant** specializing
 ## 🛠️ Top Skills & Technologies
 
 - **Languages & Tools:**  
-  SQL · Python · JavaScript · TypeScript · HTML · CSS · Dataiku · KNIME · Alteryx
+  SQL · Python · JavaScript · TypeScript · HTML · CSS · Dataiku · Alteryx
 
 - **Data Visualization:**  
   Tableau · Flourish · Datawrapper · Observable Plot
@@ -31,7 +31,7 @@ I am a **Data Visualization Engineer** and **Analytics Consultant** specializing
 
 ## 💡 Fun Facts
 
-- 🐶 Dog mom. I have a 4-year-old pit bull named Potato.
+- 🐶 Dog mom. I have a 5-year-old pit bull named Potato.
 - 🌱 Vegan  
 - 🧘 Yoga teacher & practitioner
 
